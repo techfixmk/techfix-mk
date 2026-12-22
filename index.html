@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechFix.MK | Small Appliances, Laptops &amp; Electronics Repair – Salford, Manchester (M6)</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <div class="brand" onclick="switchTab('home')">
+        <div class="brand-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><rect x="4" y="4" width="16" height="16"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+        </div>
+        <div>
+          <span class="brand-title">TECHFIX<span class="accent">.MK</span></span>
+          <p class="brand-sub">SMALL APPLIANCES &amp; ELECTRONICS REPAIR // SALFORD, MANCHESTER</p>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <button onclick="switchTab('home')" id="btn-home" class="nav-btn active">01. SERVICES</button>
+        <button onclick="switchTab('book')" id="btn-book" class="nav-btn">02. BOOK REPAIR</button>
+        <button onclick="switchTab('location')" id="btn-location" class="nav-btn">03. LOCATION (M6)</button>
+        <button onclick="switchTab('admin')" id="btn-admin" class="nav-btn admin-tab-btn">04. ADMIN PANEL</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- TAB 1: HOME & SERVICES -->
+  <main id="tab-home" class="tab-content active">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">WORKSHOP LOCATION // M6 SALFORD, MANCHESTER, UK</span>
+          <h1>SMALL DOMESTIC APPLIANCES &amp; ELECTRONIC REPAIRS.</h1>
+          <p class="hero-desc">
+            From coffee machines, vacuum cleaners, microwaves, and air fryers to laptops, consoles, and board-level micro-soldering, <strong>TechFix.MK</strong> repairs household electronics to factory spec. <strong>(We do not repair mobile phones or tablets.)</strong>
+          </p>
+          <div class="hero-actions">
+            <button onclick="switchTab('book')" class="btn btn-primary">BOOK A REPAIR &rarr;</button>
+            <button onclick="switchTab('location')" class="btn btn-secondary">VIEW SALFORD MAP</button>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img src="assets/hero-workbench.svg" alt="Technician repairing small domestic appliance and electronic circuit board" class="hero-img" />
+          <div class="hero-card-footer">
+            <span>&#9632; SMALL APPLIANCES &amp; PCBS</span>
+            <span>&#9632; SAME-DAY BENCH DIAGNOSTICS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="container section-pad">
+      <div class="section-header-row">
+        <h2 class="section-title">REPAIR CAPABILITIES</h2>
+        <span class="mono-tag">BENCH DIAGNOSTICS &amp; TESTING</span>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <img src="assets/service-agd.svg" alt="Small domestic appliances repair" class="service-img" />
+          <div class="service-body">
+            <h3>Small Domestic Appliances (AGD)</h3>
+            <p>Espresso &amp; coffee machines, cordless vacuums, microwaves, air fryers, blenders, irons, and kitchen mixers.</p>
+            <div class="price-bar">PUMP, MOTOR &amp; PCB REPAIR</div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="assets/service-laptop.svg" alt="Laptop and PC motherboard repair" class="service-img" />
+          <div class="service-body">
+            <h3>Laptops, MacBooks &amp; PCs</h3>
+            <p>Motherboard liquid damage recovery, keyboard assemblies, NVMe SSD upgrades, power circuits, and thermal repasting.</p>
+            <div class="price-bar">BOARD &amp; HARDWARE REPAIR</div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="assets/service-console.svg" alt="Micro-soldering and console repair" class="service-img" />
+          <div class="service-body">
+            <h3>Consoles &amp; Micro-Soldering</h3>
+            <p>PS5/Xbox Series HDMI port replacement, power supply boards, SMD IC chip rework, and audio equipment.</p>
+            <div class="price-bar">MICROSCOPE SMD REWORK</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- TAB 2: ONLINE BOOKING FORM -->
+  <section id="tab-book" class="tab-content container narrow-container section-pad">
+    <div class="panel-box">
+      <span class="spec-code">SERVICE DISPATCH // ONLINE INTAKE</span>
+      <h2>BOOK YOUR REPAIR ONLINE</h2>
+      <p class="muted-text">Submit your appliance or device details below. Enquiries are dispatched immediately to our Salford, Manchester (M6) bench team. <strong>Mobile phones and tablets are not accepted for repair.</strong></p>
+
+      <iframe name="hiddenMailRelay" id="hiddenMailRelay" style="display:none;"></iframe>
+
+      <form id="repairForm" class="form-stack" target="hiddenMailRelay" method="POST">
+        <input type="hidden" name="_subject" id="hiddenSubject" value="New TechFix.MK Repair Booking" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="Reference_ID" id="hiddenRefField" value="" />
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>FULL NAME *</label>
+            <input type="text" name="Customer_Name" id="custName" required placeholder="e.g. Alex Taylor" />
+          </div>
+          <div class="form-group">
+            <label>YOUR EMAIL ADDRESS *</label>
+            <input type="email" name="email" id="custEmail" required placeholder="you@example.com" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>PHONE NUMBER *</label>
+            <input type="tel" name="Phone_Number" id="custPhone" required placeholder="07700 900077" />
+          </div>
+          <div class="form-group">
+            <label>APPLIANCE / DEVICE CATEGORY *</label>
+            <select name="Category" id="custCategory" required>
+              <option value="Small Kitchen Appliance (Coffee Machine / Air Fryer / Microwave)">Small Kitchen Appliance (Coffee Machine / Air Fryer / Microwave)</option>
+              <option value="Home Care Appliance (Vacuum Cleaner / Steam Iron / Heater)">Home Care Appliance (Vacuum / Steam Iron / Heater)</option>
+              <option value="Laptop / MacBook / PC">Laptop / MacBook / PC</option>
+              <option value="Game Console (PS5 / Xbox / Switch)">Game Console (PS5 / Xbox / Switch)</option>
+              <option value="Audio & Other Home Electronics">Audio &amp; Other Home Electronics</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>BRAND &amp; MODEL *</label>
+            <input type="text" name="Brand_Model" id="custModel" required placeholder="e.g. De'Longhi Magnifica / Dyson V11 / MacBook Air" />
+          </div>
+          <div class="form-group">
+            <label>PREFERRED DROP-OFF DATE *</label>
+            <input type="date" name="Preferred_Date" id="custDate" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>FAULT DESCRIPTION *</label>
+          <textarea name="Fault_Description" id="custIssue" rows="4" required placeholder="Describe the fault (e.g. not heating, pump not priming, loss of suction, HDMI port no signal, won't power on)..."></textarea>
+        </div>
+
+        <p id="bookingError" class="error-text hidden"></p>
+
+        <button type="submit" id="submitBtn" class="btn btn-primary btn-full">DISPATCH REPAIR BOOKING &rarr;</button>
+      </form>
+
+      <div id="bookingSuccess" class="alert-success hidden">
+        <p><strong>BOOKING DISPATCHED //</strong> Your repair request has been sent to TechFix.MK. Reference ID: <span id="refCode" class="mono-bold"></span></p>
+        <p style="margin-top:0.5rem;font-size:0.84rem;">
+          Need an instant backup copy in your email app? <a id="mailtoFallbackLink" href="#" style="font-weight:800;color:#14532d;text-decoration:underline;">Send via Default Mail Client &rarr;</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: LOCATION (SALFORD, MANCHESTER, UK) -->
+  <section id="tab-location" class="tab-content container section-pad">
+    <div class="location-grid">
+      <div class="panel-box">
+        <span class="spec-code">WORKSHOP COORDINATES // 53.4920&deg; N, 2.2950&deg; W</span>
+        <h2>SALFORD, MANCHESTER, UK</h2>
+        <p class="muted-text">Located in the M6 area of Salford, Greater Manchester with direct access via A6 Broad Street, M602 Junction 2/3, and Salford Crescent Station.</p>
+
+        <ul class="info-list">
+          <li><strong>LOCATION:</strong> M6, Salford, Manchester, United Kingdom</li>
+          <li><strong>ROAD &amp; RAIL LINKS:</strong> A6 Broad Street &bull; M602 Corridor &bull; Salford Crescent</li>
+          <li><strong>OPERATING HOURS:</strong> Mon&ndash;Fri: 09:00 &ndash; 18:00 // Sat: 10:00 &ndash; 16:00</li>
+          <li><strong>BENCH PRIORITY:</strong> Online bookings receive priority diagnostic allocation upon arrival.</li>
+        </ul>
+
+        <div class="hero-actions" style="margin-top: 1.75rem;">
+          <button onclick="switchTab('book')" class="btn btn-primary">RESERVE DROP-OFF SLOT</button>
+          <a href="https://www.openstreetmap.org/?mlat=53.4920&mlon=-2.2950#map=14/53.4920/-2.2950" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">OPEN FULL MAP &nearr;</a>
+        </div>
+      </div>
+
+      <div class="map-box">
+        <iframe
+          title="TechFix.MK Location Map - M6 Salford, Manchester, UK"
+          class="live-map-frame"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-2.3220%2C53.4780%2C-2.2680%2C53.5050&layer=mapnik&marker=53.4920%2C-2.2950">
+        </iframe>
+        <div class="map-caption">
+          <span><strong>COVERAGE ZONE:</strong> M6 SALFORD, MANCHESTER, UNITED KINGDOM</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: ADMINISTRATOR BACKEND -->
+  <section id="tab-admin" class="tab-content container section-pad">
+    <div id="adminLoginBox" class="panel-box narrow-box">
+      <span class="spec-code">RESTRICTED STAFF AREA</span>
+      <h2>ADMINISTRATION BACKEND</h2>
+      <p class="muted-text">Authorised workshop technicians only. Enter your staff access password to continue.</p>
+      <form onsubmit="handleAdminLogin(event)" class="form-stack">
+        <div class="form-group">
+          <label>STAFF PASSWORD</label>
+          <input type="password" id="adminPass" required autocomplete="current-password" placeholder="••••••••" />
+        </div>
+        <p id="loginError" class="error-text hidden"></p>
+        <button type="submit" id="loginBtn" class="btn btn-primary btn-full">AUTHENTICATE &rarr;</button>
+      </form>
+    </div>
+
+    <div id="adminDashboard" class="hidden">
+      <div class="admin-header">
+        <div>
+          <span class="spec-code">LIVE WORKSHOP QUEUE</span>
+          <h2>TECHFIX.MK // ADMIN CONTROL</h2>
+        </div>
+        <div class="admin-actions">
+          <button onclick="togglePasswordModal()" class="btn btn-secondary">CHANGE PASSWORD</button>
+          <button onclick="exportCSV()" class="btn btn-secondary">EXPORT CSV</button>
+          <button onclick="logoutAdmin()" class="btn btn-danger">LOCK SESSION</button>
+        </div>
+      </div>
+
+      <div id="passwordChangePanel" class="panel-box password-panel hidden">
+        <div class="password-panel-header">
+          <div>
+            <span class="spec-code">SECURITY SETTINGS</span>
+            <h3>UPDATE STAFF PASSWORD</h3>
+          </div>
+          <button type="button" onclick="togglePasswordModal()" class="del-btn">CLOSE [X]</button>
+        </div>
+        <form onsubmit="handleChangePassword(event)" class="form-stack" style="margin-top: 1rem;">
+          <div class="form-row">
+            <div class="form-group">
+              <label>CURRENT PASSWORD *</label>
+              <input type="password" id="currentPassInput" required placeholder="••••••••" />
+            </div>
+            <div class="form-group">
+              <label>NEW PASSWORD (MIN 8 CHARS) *</label>
+              <input type="password" id="newPassInput" required minlength="8" placeholder="••••••••" />
+            </div>
+            <div class="form-group">
+              <label>CONFIRM NEW PASSWORD *</label>
+              <input type="password" id="confirmPassInput" required minlength="8" placeholder="••••••••" />
+            </div>
+          </div>
+          <p id="passChangeMsg" class="hidden"></p>
+          <div>
+            <button type="submit" class="btn btn-primary">SAVE NEW PASSWORD</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-label">TOTAL TICKETS</span>
+          <strong id="statTotal" class="stat-num">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">PENDING INTAKE</span>
+          <strong id="statPending" class="stat-num amber">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">ON WORKBENCH</span>
+          <strong id="statProgress" class="stat-num">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">COMPLETED</span>
+          <strong id="statDone" class="stat-num green">0</strong>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>REF ID</th>
+              <th>CUSTOMER</th>
+              <th>APPLIANCE / DEVICE</th>
+              <th>FAULT REPORT</th>
+              <th>DATE</th>
+              <th>STATUS</th>
+              <th>ACTION</th>
+            </tr>
+          </thead>
+          <tbody id="bookingsTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      &copy; 2026 TECHFIX.MK SMALL APPLIANCE &amp; ELECTRONIC REPAIR SERVICE // M6 SALFORD, MANCHESTER, UNITED KINGDOM.
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

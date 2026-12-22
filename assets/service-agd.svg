@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="600" height="350">
+  <rect width="600" height="350" fill="#e7e5e0"/>
+  <rect x="200" y="48" width="200" height="225" rx="8" fill="#0f0f0f"/>
+  <rect x="216" y="64" width="168" height="58" fill="#ffffff"/>
+  <circle cx="255" cy="93" r="14" fill="none" stroke="#ff5500" stroke-width="4"/>
+  <rect x="295" y="83" width="68" height="20" fill="#facc15"/>
+  <rect x="255" y="122" width="90" height="28" fill="#374151"/>
+  <path d="M 272 195 H 328 L 322 248 H 278 Z" fill="#ffffff"/>
+  <path d="M 328 205 H 342 V 232 H 324" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="216" y="248" width="168" height="14" fill="#ff5500"/>
+  <text x="300" y="318" fill="#0f0f0f" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">COFFEE MACHINES, VACUUMS &amp; KITCHEN AGD</text>
+</svg>

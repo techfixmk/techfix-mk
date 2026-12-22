@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="600" height="350">
+  <rect width="600" height="350" fill="#e7e5e0"/>
+  <rect x="165" y="100" width="270" height="120" rx="20" fill="#0f0f0f"/>
+  <path d="M 225 140 V 180 M 205 160 H 245" stroke="#ffffff" stroke-width="8" stroke-linecap="square"/>
+  <circle cx="365" cy="145" r="9" fill="#ff5500"/>
+  <circle cx="390" cy="162" r="9" fill="#facc15"/>
+  <circle cx="340" cy="162" r="9" fill="#ffffff"/>
+  <circle cx="365" cy="180" r="9" fill="#ff5500"/>
+  <text x="300" y="318" fill="#0f0f0f" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">CONSOLE HDMI &amp; SMD SOLDERING</text>
+</svg>
