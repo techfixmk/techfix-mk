@@ -67,6 +67,7 @@ function switchTab(tabName) {
   document.getElementById('btn-' + tabName).classList.add('active');
 
   if (tabName === 'admin') renderBookings();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function getBookings() {
